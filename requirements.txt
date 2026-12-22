@@ -1,10 +1,10 @@
 annotated-types==0.7.0
-anyio==4.12.0
-certifi==2026.7.22
+anyio==4.14.2
+certifi==2026.10.18
 click==8.3.1
 charset-normalizer==3.5.1
 dnspython==2.7.0
-docutils==0.22.4
+docutils==0.23.1
 email_validator==2.3.0
 fastapi==0.128.6
 fastapi-cli==0.0.20
@@ -13,7 +13,7 @@ httpcore==1.0.9
 httptools==0.7.1
 httpx==0.28.1
 id==1.6.1
-idna==3.11
+idna==3.15
 importlib_metadata==8.7.1
 iniconfig==2.3.0
 jaraco.classes==3.4.0
@@ -42,10 +42,10 @@ requests-toolbelt==1.0.0
 rfc3986==2.0.0
 rich==14.3.3
 rich-toolkit==0.18.1
-setuptools==80.9.0
+setuptools==84.1.0
 shellingham==1.5.4
 sniffio==1.3.1
-starlette==0.52.1
+starlette==1.3.1
 twine==7.0.0
 typer==0.21.1
 typing_extensions==4.15.0
